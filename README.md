@@ -20,6 +20,29 @@ I bring 2+ years of first-level technical support experience across phone, email
 - **Frameworks & tools:** .NET Framework, WinForms, Git/GitHub, REST APIs, Jira, Microsoft Azure, Docker
 - **Systems:** Windows, Linux/Unix, Microsoft 365, Microsoft Office (Excel, Word, Outlook — advanced)
 
+## 💼 Experience
+### Technical Service Representative — Destino Infotech
+**Sep 2021–Nov 2022**
+- Provided first-level technical support and help desk support to users by phone, email and ticketing system, resolving technical issues efficiently and professionally.
+- Troubleshot hardware, software, user account and application support issues, identifying root causes and applying effective solutions.
+- Documented incidents, troubleshooting steps, resolutions and follow-up actions accurately in CRM/ticketing systems to maintain complete support records.
+- Prioritised and managed support tickets based on urgency and impact, ensuring timely updates and resolution.
+- Escalated unresolved or complex technical problems to the appropriate team with clear notes, diagnostic findings and customer impact details.
+- Communicated technical information in clear, user-friendly language and confirmed resolution with users before closing tickets.
+- Maintained a customer-focused approach while handling multiple support requests and meeting service expectations.
+
+**Keywords:** Technical Support · Help Desk Support · First-Level Support · IT Troubleshooting · Ticketing Systems · CRM Documentation · Incident Management · Technical Escalation · User Account Support · Application Support · Hardware Troubleshooting · Software Troubleshooting · Root Cause Analysis · Customer Service
+
+### Data Science Intern — Destinto Infotech
+**Aug 2020–Feb 2021 · Aurangabad, Maharashtra, India · Hybrid**
+- Analysed large datasets using statistical methods and machine-learning algorithms to identify trends and support data-driven business decisions.
+- Assisted in developing and implementing predictive models to improve operational efficiency and targeted marketing strategies.
+- Created data visualizations and stakeholder reports using Tableau and Matplotlib.
+- Collected, cleaned and preprocessed data in collaboration with data scientists and software engineers to improve data quality for analysis.
+- Used Python, R, Pandas and NumPy for data manipulation, exploratory data analysis and reporting.
+
+**Keywords:** Data Analysis · Statistical Analysis · Machine Learning · Predictive Modeling · Data Visualization · Data Cleaning · Python · R · Pandas · NumPy · Tableau · Matplotlib
+
 ## 📂 Projects
 - **[PC Health Check](https://github.com/aishwarya200304/pc-health-check)** — Python tool that generates a one-click system report (OS, CPU, memory, disk, network, uptime) to attach to a support ticket
 - **[Support Ticket Data Analysis](https://github.com/aishwarya200304/support-ticket-data-analysis)** — SQL + Python analysis of help-desk ticket data: volume by category and priority, resolution times, SLA-style insights
